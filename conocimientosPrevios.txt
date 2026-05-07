@@ -1,0 +1,5 @@
+-SQL básico (uso en Salesforce)
+-AMPscript básico (uso en Salesforce Marketing Cloud)
+-AMPscript básico (uso en Salesforce Marketing Cloud)
+-Entiendo html pero no sé escribirlo (aún)
+-Entiendo css pero no sé escribirlo (aún)
